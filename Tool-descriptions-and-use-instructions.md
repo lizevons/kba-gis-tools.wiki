@@ -70,7 +70,9 @@ Saving the output as a shapefile will truncate the column headers. If you save a
 
 Not all species included in the IUCN Red List have range maps associated with their assessments. Sometimes, assessments do have occurrence records associated with them. Occurrence records are point data (defined by latitude and longitude) indicating points on a map where a species has been observed.
 
-![Occurrence records for the Bicoloured Paradise Skipper (*Abantis bicolor*) associated with the species' IUCN Red List assessment.](imgs/abantis-bicolor-occurrences.PNG)
+[![](imgs/abantis-bicolor-occurrences.PNG)](https://www.iucnredlist.org/species/161277582/168312437)
+
+Occurrence records for the Bicoloured Paradise Skipper (*Abantis bicolor*) associated with the species' IUCN Red List assessment.
 
 Occurrence records for species can also be obtained from sources such as [GBIF](https://www.gbif.org/), [iNaturalist](https://inaturalist.org/) or [eBird](https://ebird.org/home). Species occurrence databases often include multiple observations from the same locality, therefore counting the number of occurrence records cannot give a reliable estimate of the number of localities for a species. According to the KBA guidelines:
 
