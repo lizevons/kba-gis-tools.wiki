@@ -7,4 +7,4 @@ See the README on the repository main page for instructions on how to set up the
 ## Contents
 
 * [How to use kba_process_iucn_range_maps_seasonality.model3](Tool-descriptions-and-use-instructions#processing-iucn-range-maps-according-to-key-biodiversity-area-guidelines)
-* [How to use kba_determine_distinct_localities_from_occurrences.model3]()
+* [How to use kba_determine_distinct_localities_from_occurrences.model3](Tool-descriptions-and-use-instructions#using-species-occurrence-records-to-identify-distinct-localities-for-the-number-of-localities-population-parameter)
