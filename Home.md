@@ -2,7 +2,7 @@ Welcome to the kba-gis-tools wiki! These pages provide detailed instructions on 
 
 ## Getting started
 
-See the README on the repository main page for instructions on how to set up these tools.
+See the [README](https://github.com/lizevons/kba-gis-tools/blob/main/README.md) on the repository main page for instructions on how to set up these tools.
 
 ## Contents
 
